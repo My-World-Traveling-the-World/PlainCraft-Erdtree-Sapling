@@ -1,0 +1,12 @@
+{
+  "block.plaincraft_erdtree_sapling.golden_erdtree_sapling": "Golden Erdtree Sapling (Creative Only)",
+  "item.plaincraft_erdtree_sapling.golden_erdtree_sapling": "Golden Erdtree Sapling (Creative Only)",
+  "message.plaincraft_erdtree_sapling.creative_only": "Only Creative Mode players can use the Golden Erdtree Sapling.",
+  "message.plaincraft_erdtree_sapling.sneak_confirm": "Sneak and use bone meal to start staged Golden Erdtree generation.",
+  "message.plaincraft_erdtree_sapling.pack_missing": "No indexed Golden Erdtree pack was found. Put exactly one Golden Erdtree ZIP in custom_packs and fully restart the game.",
+  "message.plaincraft_erdtree_sapling.failed": "Golden Erdtree generation failed to start; the sapling was restored.",
+  "message.plaincraft_erdtree_sapling.started": "Staged generation started from the single installed Golden Erdtree pack. You may leave and resume later.",
+  "message.plaincraft_erdtree_sapling.already_running": "A Golden Erdtree generation task is already running.",
+  "message.plaincraft_erdtree_sapling.height_too_low": "There is not enough space above this position for the complete crown in the selected tree pack.",
+  "message.plaincraft_erdtree_sapling.multiple_packs": "Multiple Golden Erdtree packs were found. Keep only one size version and fully restart the game."
+}

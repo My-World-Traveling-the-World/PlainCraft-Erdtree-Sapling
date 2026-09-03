@@ -1,0 +1,12 @@
+{
+  "block.plaincraft_erdtree_sapling.golden_erdtree_sapling": "黄金树苗（创造模式专属）",
+  "item.plaincraft_erdtree_sapling.golden_erdtree_sapling": "黄金树苗（创造模式专属）",
+  "message.plaincraft_erdtree_sapling.creative_only": "只有创造模式玩家可以使用黄金树苗",
+  "message.plaincraft_erdtree_sapling.sneak_confirm": "请按住潜行键并使用骨粉，以确认启动分区生成黄金树",
+  "message.plaincraft_erdtree_sapling.pack_missing": "未找到带分区索引的黄金树包，请在 custom_packs 中放入一个黄金树 ZIP 后完全重启游戏",
+  "message.plaincraft_erdtree_sapling.failed": "黄金树生成启动失败，树苗已恢复",
+  "message.plaincraft_erdtree_sapling.started": "已按当前唯一安装的黄金树包启动分区生成，可退出世界并在稍后继续",
+  "message.plaincraft_erdtree_sapling.already_running": "已有一个黄金树生成任务正在进行，请等待完成",
+  "message.plaincraft_erdtree_sapling.height_too_low": "当前位置上方空间不足，当前树包的完整树冠无法放入世界最高建造高度",
+  "message.plaincraft_erdtree_sapling.multiple_packs": "检测到多个黄金树包：请只保留一个尺寸版本，完全重启游戏后再催熟树苗"
+}

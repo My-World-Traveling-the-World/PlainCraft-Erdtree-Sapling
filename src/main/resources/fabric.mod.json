@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "plaincraft_erdtree_sapling",
+  "version": "${version}",
+  "name": "PlainCraft Golden Erdtree Sapling",
+  "description": "Creative-only sapling and chunk-streamed Golden Erdtree generator.",
+  "authors": ["Plain Craft"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["local.plaincraft.erdtreesapling.GoldenErdtreeSaplingMod"],
+    "client": ["local.plaincraft.erdtreesapling.GoldenErdtreeSaplingClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "tanshugetrees": "*"
+  }
+}
