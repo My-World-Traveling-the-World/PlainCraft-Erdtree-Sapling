@@ -1,0 +1,21 @@
+{
+  "mod_id": "plaincraft_erdtree_sapling",
+  "version": "1.5.0",
+  "minecraft": "1.21.1",
+  "loader": "Fabric",
+  "creative_sapling_staged_generation": true,
+  "sanctuary_lazy_chunk_generation": true,
+  "unloaded_tree_chunks_are_not_forced": true,
+  "chunky_generation_future_bridge": true,
+  "chunky_existing_tree_chunks_force_loaded_only_when_incomplete": true,
+  "chunky_tree_slice_ticket_barrier": true,
+  "chunky_tree_slice_completion_future": true,
+  "lazy_completed_regions_persisted_as_bitset": true,
+  "lazy_partial_region_offsets_persisted": true,
+  "resume_bound_to_cached_index": true,
+  "maximum_blocks_per_tick": 25000,
+  "maximum_lazy_regions_per_tick": 16,
+  "null_owner_safe": true,
+  "jar_bytes": 41320,
+  "sha256": "9044A974A0FCE5980CA4AD97B3B0C92DA5F9F0B90A1A32C6D3FE4529E2245FAD"
+}
