@@ -12,8 +12,13 @@ repositories {
     maven { url = 'https://maven.fabricmc.net/' }
 }
 
-def instanceMods = file('D:/minecraft/Plain Craft Launcher 2/.minecraft/versions/1.6-RC1/mods')
-def hugeTreesJar = fileTree(instanceMods) { include '*tanshugetrees-fabric-rebuild*.jar' }.singleFile
+// 首选指定的巨树成品，避免构建绑定已退役的游戏实例。
+def instanceMods = file(providers.gradleProperty('instanceModsDir').orElse(
+        'D:/minecraft/Plain Craft Launcher 2/.minecraft/versions/【云游四海】WAYFARING/mods').get())
+def hugeTreesJar = providers.gradleProperty('hugeTreesJar').map { file(it) }.orElse(providers.provider {
+    fileTree(instanceMods) { include '*tanshugetrees-fabric-rebuild*.jar' }.singleFile
+}).get()
+if (!hugeTreesJar.isFile()) throw new GradleException("找不到巨树依赖：${hugeTreesJar}，请传入 -PhugeTreesJar")
 
 dependencies {
     minecraft "com.mojang:minecraft:${project.minecraft_version}"
