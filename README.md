@@ -1,13 +1,23 @@
-# 🌱 黄金树树苗（PlainCraft Golden Erdtree Sapling）
+<div align="center">
 
-[![Version](https://img.shields.io/badge/version-1.5.0-gold.svg)](gradle.properties)
-[![Mod ID](https://img.shields.io/badge/mod%20id-plaincraft__erdtree__sapling-blue.svg)](src/main/resources/fabric.mod.json)
-[![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-green.svg)](https://www.minecraft.net/)
-[![Fabric Loader](https://img.shields.io/badge/Fabric%20Loader-%3E%3D0.16.0-blue.svg)](https://fabricmc.net/)
-[![Java](https://img.shields.io/badge/Java-21-red.svg)](https://adoptium.net/)
-[![Repo Visibility](https://img.shields.io/badge/Repo-Private-lightgrey.svg)](docs/README.md)
+# 🌱 云游四海 · 黄金树树苗
 
-> **创造模式专属黄金树苗与分块流式黄金树生成器**：从 `tanshugetrees` 自定义树包中提取 `erdtree_chunked_v1.idx` 分块索引，支持分帧放置（带断点续传）、按玩家区块加载流式懒生成（`activateLazy`），以及面向 Chunky 预生成的逐区块异步完成桥接。
+### PlainCraft Golden Erdtree Sapling
+
+创造模式专属黄金树苗与分块流式黄金树生成器：支持 `erdtree_chunked_v1.idx` 分帧放置、按玩家区块加载流式懒生成（`activateLazy`）及 Chunky 异步预生成桥接。
+
+[![Version](https://img.shields.io/badge/Version-1.5.0-gold?style=flat-square)](gradle.properties)
+[![Mod ID](https://img.shields.io/badge/Mod%20ID-plaincraft__erdtree__sapling-4a90e2?style=flat-square)](src/main/resources/fabric.mod.json)
+[![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-62b47a?style=flat-square)](https://www.minecraft.net/)
+[![Fabric Loader](https://img.shields.io/badge/Fabric%20Loader-%3E%3D0.16.0-dbd0b4?style=flat-square)](https://fabricmc.net/)
+[![Java](https://img.shields.io/badge/Java-21-orange?style=flat-square)](https://adoptium.net/)
+[![License](https://img.shields.io/badge/License-%E6%9C%AA%E5%A3%B0%E6%98%8E-lightgrey?style=flat-square)](docs/maintenance/known-issues.md)
+[![GitHub Stars](https://img.shields.io/github/stars/My-World-Traveling-the-World/PlainCraft-Erdtree-Sapling?style=flat-square)](https://github.com/My-World-Traveling-the-World/PlainCraft-Erdtree-Sapling/stargazers)
+[![GitHub Issues](https://img.shields.io/github/issues/My-World-Traveling-the-World/PlainCraft-Erdtree-Sapling?style=flat-square)](https://github.com/My-World-Traveling-the-World/PlainCraft-Erdtree-Sapling/issues)
+
+[文档中心](docs/README.md) · [玩法机制](docs/guide/gameplay.md) · [已知问题](docs/maintenance/known-issues.md) · [云游四海主页](https://github.com/My-World-Traveling-the-World)
+
+</div>
 
 ---
 
@@ -64,3 +74,12 @@ flowchart LR
 - [玩法、树包准备、生成机制与 Chunky 桥接](docs/guide/gameplay.md)
 - [已知问题与构建说明](docs/maintenance/known-issues.md)
 - [贡献指南](CONTRIBUTING.md)
+---
+
+## 🧩 云游四海生态
+
+本项目属于 **[云游四海（PlainCraft）](https://github.com/My-World-Traveling-the-World)** Minecraft 1.21.1 Fabric 开源模组生态：
+
+- 🌏 **[云游四海组织主页](https://github.com/My-World-Traveling-the-World)** — 全生态 44 个公开模组/组件索引与世界生成架构总览
+- 🔌 **[PlainCraft-Worldgen-API](https://github.com/My-World-Traveling-the-World/PlainCraft-Worldgen-API)** — 公共世界生成与负载协同前置契约（`roadweaver_api`）
+- 🌊 **[Streams-Reflowing](https://github.com/My-World-Traveling-the-World/Streams-Reflowing)** → 🏯 **[PlainCraft-Great-Wall](https://github.com/My-World-Traveling-the-World/PlainCraft-Great-Wall)** → 🛤️ **[Roadweaver-Remastered](https://github.com/My-World-Traveling-the-World/Roadweaver-Remastered)** — 主世界严格串行生成核心三部曲
